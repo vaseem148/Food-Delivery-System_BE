@@ -9,7 +9,7 @@ const connectDB = async (): Promise<void> => {
     console.log('✅ MongoDB connected successfully');
   } catch (error) {
     console.error('❌ MongoDB connection error:', error);
-    process.exit(1);
+    console.warn('⚠️ Server will continue running, database features will be offline until MongoDB is started.');
   }
 };
 
